@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vipyoussef-cloud.github.io/google-index-test-9c4f2a7b/sitemap.xml
